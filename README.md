@@ -101,21 +101,21 @@ Open `schema.sql` and write your solution. The file should run from top to botto
 ### Grading: Schema Design (20 pts)
 
 **Setup (4 pts)**
-- [ ] The SQL file starts by connecting to the correct database with `\c`
-- [ ] `DROP TABLE IF EXISTS` statements appear before all `CREATE TABLE` statements, in reverse dependency order
-- [ ] `CREATE TABLE` statements appear in dependency order (parent tables before child tables)
-- [ ] The file can be executed multiple times without errors
+- [x] The SQL file starts by connecting to the correct database with `\c`
+- [x] `DROP TABLE IF EXISTS` statements appear before all `CREATE TABLE` statements, in reverse dependency order
+- [x] `CREATE TABLE` statements appear in dependency order (parent tables before child tables)
+- [x] The file can be executed multiple times without errors
 
 **Table Structure (8 pts)**
-- [ ] Every table has a `SERIAL PRIMARY KEY` column named after the table (e.g., `artist_id`)
-- [ ] All columns have appropriate data types
-- [ ] At least two columns across the schema have `NOT NULL` constraints
-- [ ] Foreign key columns use `REFERENCES other_table(other_table_id)` syntax
+- [x] Every table has a `SERIAL PRIMARY KEY` column named after the table (e.g., `artist_id`)
+- [x] All columns have appropriate data types
+- [x] At least two columns across the schema have `NOT NULL` constraints
+- [x] Foreign key columns use `REFERENCES other_table(other_table_id)` syntax
 
 **Relationships (6 pts)**
-- [ ] At least one one-to-many relationship is represented with a foreign key column
-- [ ] A many-to-many relationship is represented with a dedicated association table
-- [ ] The association table has a `UNIQUE (col1, col2)` constraint on its two foreign key columns
+- [x] At least one one-to-many relationship is represented with a foreign key column
+- [x] A many-to-many relationship is represented with a dedicated association table
+- [x] The association table has a `UNIQUE (col1, col2)` constraint on its two foreign key columns
 
 **Seed Data (2 pts)**
-- [ ] At least 3 rows are inserted into each table with realistic, consistent data
+- [x] At least 3 rows are inserted into each table with realistic, consistent data
